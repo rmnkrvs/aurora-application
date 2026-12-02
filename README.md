@@ -4,9 +4,9 @@ Northern lights forecast and diary for your sightings.
 
 ## Screenshots
 
-| <img src="./assets/welcomescreen.jpeg" width="200"> | <img src="./assets/forecastsscreen(1).jpeg" width="200"> |
-| <img src="./assets/sightingsscreen.jpeg" width="200"> | <img src="./assets/addnewsighting.jpeg" width="200"> |
-| <img src="./assets/placesscreen.jpeg" width="200"> | <img src="./assets/insightsscreen.jpeg" width="200"> |
+<img src="./assets/welcomescreen.jpeg" width="200"> <img src="./assets/forecastsscreen(1).jpeg" width="200"> 
+<img src="./assets/sightingsscreen.jpeg" width="200"> <img src="./assets/addnewsighting.jpeg" width="200"> 
+<img src="./assets/placesscreen.jpeg" width="200"> <img src="./assets/insightsscreen.jpeg" width="200"> 
 
 ## Features
 
@@ -19,7 +19,7 @@ Northern lights forecast and diary for your sightings.
 
 ## How the score works
 
-The chance percentafe is an estimate, not an official forecast. It combines four things: each is scored 0–100 % and they are multiplied, so one weak factor can pull the whole result down.
+The chance percentage is an estimate, not an official forecast. It combines four things: each is scored 0–100 % and they are multiplied, so one weak factor can pull the whole result down.
 
 | Factor | Based on |
 |---|---|
@@ -71,6 +71,7 @@ utils/           score, forecast, time, moon and statistics logic
 - Red night mode for outdoors use
 - Notifications when the chance of viewing is high
 - A comparison of forecast score and sightings over time
+- Option to search for places and see how the forecasts are there
 
 ## Credits
 
