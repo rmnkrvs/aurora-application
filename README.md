@@ -4,9 +4,9 @@ Northern lights forecast and diary for your sightings.
 
 ## Screenshots
 
-<img src="./assets/welcomescreen.jpeg" width="200"> <img src="./assets/forecastsscreen(1).jpeg" width="200"> 
-<img src="./assets/sightingsscreen.jpeg" width="200"> <img src="./assets/addnewsighting.jpeg" width="200"> 
-<img src="./assets/placesscreen.jpeg" width="200"> <img src="./assets/insightsscreen.jpeg" width="200"> 
+<img src="./assets/welcomescreen.jpeg" width="250"> <img src="./assets/forecastsscreen(1).jpeg" width="250"> 
+<img src="./assets/sightingsscreen.jpeg" width="250"> <img src="./assets/addnewsighting.jpeg" width="250"> 
+<img src="./assets/placesscreen.jpeg" width="250"> <img src="./assets/insightsscreen.jpeg" width="250"> 
 
 ## Features
 
